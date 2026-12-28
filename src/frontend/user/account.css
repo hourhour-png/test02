@@ -1,0 +1,31 @@
+.account { max-width: 640px; margin: 0 auto; padding: 24px 16px; font-family: system-ui, sans-serif; color: #17202a; }
+.account h1 { margin: 0 0 16px; }
+
+.tabs { display: flex; gap: 24px; border-bottom: 2px solid #dde3ea; margin-bottom: 20px; }
+.tabs a { padding: 8px 0; color: #566573; text-decoration: none; margin-bottom: -2px; border-bottom: 2px solid transparent; }
+.tabs a.active { color: #1d4ed8; border-color: #1d4ed8; font-weight: 600; }
+
+.card { border: 1px solid #dde3ea; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.card header, .card ul li { display: flex; justify-content: space-between; gap: 12px; }
+.card ul { list-style: none; padding: 0; }
+.card label { display: grid; gap: 4px; margin-bottom: 12px; }
+.account input, .account select { padding: 9px; font: inherit; border: 1px solid #b8c2cc; border-radius: 6px; }
+.account input:disabled { background: #f2f4f7; color: #566573; }
+
+.account button { padding: 9px 16px; font: inherit; border: 1px solid #1d4ed8; border-radius: 6px; background: #1d4ed8; color: #fff; cursor: pointer; }
+.account button.secondary { background: #fff; color: #1d4ed8; }
+.actions { display: flex; gap: 8px; }
+
+.muted { color: #566573; }
+.total { text-align: right; font-weight: 600; }
+.status.processing { color: #a15c00; }
+.status.shipped { color: #1d4ed8; }
+.status.delivered { color: #1e7a3c; }
+.status.cancelled { color: #b42318; }
+
+.track { display: flex; gap: 4px; list-style: none; padding: 0; }
+.track li { flex: 1; border-top: 4px solid #dde3ea; padding-top: 6px; font-size: 0.85rem; color: #566573; }
+.track li.done { border-color: #1d4ed8; color: #17202a; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.filters input { flex: 1; min-width: 200px; }

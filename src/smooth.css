@@ -1,0 +1,106 @@
+/* smooth.css — import នៅក្រោយ CSS ផ្សេងទៀតទាំងអស់ */
+
+:root {
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 0.12s;
+  --normal: 0.35s;
+}
+
+html { scroll-behavior: smooth; }
+
+/* ===== Transition រួម ===== */
+.sh-btn,
+.shop-btn,
+.category-item,
+.category-heading a,
+.navbar-links > a,
+.categories-btn,
+.categories-dropdown a,
+.navbar-search,
+.navbar-search button,
+.cart-btn,
+.profile-btn,
+.login-btn,
+.register-btn,
+.profile-footer a,
+.menu-toggle,
+.clear-btn,
+.delete-btn,
+.quantity-control button,
+.back-shopping,
+.checkout-btn,
+.product-card,
+.cart-item {
+  transition:
+    color var(--normal) var(--ease),
+    background-color var(--normal) var(--ease),
+    border-color var(--normal) var(--ease),
+    box-shadow var(--normal) var(--ease),
+    opacity var(--normal) var(--ease),
+    transform var(--normal) var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.product-image img {
+  transition: transform 0.5s var(--ease);
+}
+
+.arrow {
+  transition: transform var(--normal) var(--ease);
+}
+
+/* ===== ពេលចុច (ចុះលឿន ឡើងវិញថ្នមៗ) ===== */
+.sh-btn:active,
+.shop-btn:active,
+.category-item:active,
+.navbar-links > a:active,
+.categories-btn:active,
+.profile-btn:active,
+.login-btn:active,
+.register-btn:active,
+.checkout-btn:active {
+  transform: scale(0.96);
+  transition-duration: var(--fast);
+}
+
+.cart-btn:active,
+.menu-toggle:active,
+.navbar-search button:active,
+.quantity-control button:active,
+.delete-btn:active,
+.clear-btn:active {
+  transform: scale(0.88);
+  transition-duration: var(--fast);
+}
+
+.product-card:active {
+  transform: scale(0.98);
+  transition-duration: var(--fast);
+}
+
+/* ===== ពេលបើក menu ===== */
+@keyframes menuIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.categories-dropdown,
+.profile-dropdown {
+  animation: menuIn var(--normal) var(--ease);
+}
+
+@media (max-width: 850px) {
+  .navbar-links.active {
+    animation: menuIn var(--normal) var(--ease);
+  }
+}
+
+/* ===== សម្រាប់អ្នកដែលបិទ animation ក្នុងឧបករណ៍ ===== */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,122 @@
+.footer {
+  background-color: #111827;
+  color: #d1d5db;
+  padding-top: 50px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1fr;
+  gap: 40px;
+}
+
+.footer h2 {
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.footer h2 span {
+  color: #3b82f6;
+}
+
+.footer h3 {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.footer h3::after {
+  content: "";
+  display: block;
+  width: 35px;
+  height: 3px;
+  background-color: #3b82f6;
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+.footer p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 6px;
+}
+
+/* Quick link buttons look like text links */
+.footer button {
+  display: block;
+  background: none;
+  border: none;
+  padding: 0;
+  margin-bottom: 10px;
+  color: #d1d5db;
+  font-size: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer button:hover {
+  color: #3b82f6;
+  transform: translateX(4px);
+}
+
+/* Social links */
+.footer a {
+  display: block;
+  color: #d1d5db;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer a:hover {
+  color: #3b82f6;
+  transform: translateX(4px);
+}
+
+.footer-bottom {
+  border-top: 1px solid #374151;
+  text-align: center;
+  padding: 18px 20px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: center;
+  }
+
+  .footer h3::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer button {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .footer button:hover,
+  .footer a:hover {
+    transform: none;
+  }
+}
